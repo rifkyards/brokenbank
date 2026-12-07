@@ -15,8 +15,8 @@ on:
   workflow_dispatch:
 
 env:
-  AWS_REGION: ap-southeast-3
-  EKS_CLUSTER_NAME: rifky-cluster
+  AWS_REGION: ap-southeast-1
+  EKS_CLUSTER_NAME: rifky-cluster-sg
   ECR_REPOSITORY: rifkyards/brokenbank
   CORTEX_API_KEY: ${{ secrets.CORTEX_API_KEY }}
   CORTEX_API_KEY_ID: ${{ vars.CORTEX_API_KEY_ID }}
